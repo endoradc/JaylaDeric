@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>UNFINISHED // Message Log</title>
+<style>
+:root{--bg:#0a0b0d;--panel:#121418;--panel2:#1b1f26;--line:rgba(255,255,255,0.08);--accent:#a31919;--text:#d8dbe0;--muted:#8b9098}
+*{box-sizing:border-box}
+body{margin:0;background:#050607;color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;padding:30px}
+.wrapper{max-width:1100px;margin:auto;border:1px solid var(--line);background:var(--panel);border-radius:18px;overflow:hidden}
+.header{padding:16px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.header .title{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px;color:var(--muted)}
+.status{font-size:12px;color:#c8a0a0;letter-spacing:.15em;text-transform:uppercase}
+.layout{display:grid;grid-template-columns:300px 1fr}
+.sidebar{border-right:1px solid var(--line);padding:20px;background:rgba(255,255,255,.015)}
+.block{border:1px solid var(--line);background:var(--panel2);border-radius:14px;padding:14px;margin-bottom:16px}
+.label{font-size:11px;text-transform:uppercase;color:var(--muted);letter-spacing:.15em;margin-bottom:6px}
+.meta{font-size:13px;line-height:1.6;color:#bfc4cc}
+.main{padding:22px;display:flex;flex-direction:column;gap:16px}
+.note{border:1px dashed rgba(163,25,25,.45);background:rgba(163,25,25,.06);border-radius:12px;padding:12px;font-size:13px;color:#d7b4b4}
+.entry{border:1px solid var(--line);border-radius:14px;background:#0f1216}
+.entryhead{padding:12px 16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between}
+.from{font-weight:700}
+.role{font-size:11px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+.body{padding:16px;line-height:1.7;white-space:pre-wrap;font-size:15px}
+.jayla{border-left:3px solid var(--accent)}
+.deric{border-left:3px solid #6b7280}
+.footer{margin-top:10px;font-size:13px;color:#c8cbd1}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.sidebar{border-right:none;border-bottom:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<div class="wrapper">
+
+<div class="header">
+<div class="title">Local Message Archive</div>
+<div class="status">Manual Log // Jayla Knox</div>
+</div>
+
+<div class="layout">
+
+<div class="sidebar">
+
+<div class="block">
+<div class="label">System</div>
+<div class="meta">
+Source: Jayla Knox personal terminal<br>
+Purpose: Personal archive<br>
+Thread: Deric Matthews<br>
+Status: Unfinished
+</div>
+</div>
+
+<div class="block">
+<div class="label">Context</div>
+<div class="meta">
+Ely raid ended the operation publicly.<br>
+Routes went silent afterward.<br>
+Certain matters between the parties remained unresolved.
+</div>
+</div>
+
+<div class="note">
+A hidden file is present elsewhere in the archive. It is intended for Bradford alone.
+</div>
+
+</div>
+
+<div class="main">
+
+<div class="entry deric">
+<div class="entryhead">
+<div>
+<div class="from">Deric</div>
+<div class="role">Message</div>
+</div>
+<div>Earlier</div>
+</div>
+<div class="body">You should have stayed gone.
+
+They said Ely wrapped it up. Everyone walked away thinking the story ended there.
+
+You and I both know that isn't how this works.</div>
+</div>
+
+<div class="entry jayla">
+<div class="entryhead">
+<div>
+<div class="from">Jayla</div>
+<div class="role">Reply</div>
+</div>
+<div>Later</div>
+</div>
+<div class="body">Ely didn't end anything.
+
+It just scattered the pieces.
+
+People like to call that closure when they're tired of looking.</div>
+</div>
+
+<div class="entry deric">
+<div class="entryhead">
+<div>
+<div class="from">Deric</div>
+<div class="role">Message</div>
+</div>
+<div>Later</div>
+</div>
+<div class="body">You always had a word for it.
+
+Choice when it helped you.
+Duty when you needed a shield.
+Survival when there was blood on the floor and no better explanation.</div>
+</div>
+
+<div class="entry jayla">
+<div class="entryhead">
+<div>
+<div class="from">Jayla</div>
+<div class="role">Reply</div>
+</div>
+<div>Later</div>
+</div>
+<div class="body">Those were just names.
+
+North lied.
+South used me.
+East left me there.
+
+West never pretended to be anything else.</div>
+</div>
+
+<div class="entry deric">
+<div class="entryhead">
+<div>
+<div class="from">Deric</div>
+<div class="role">Message</div>
+</div>
+<div>Later</div>
+</div>
+<div class="body">So what is this?
+
+You calling me back to settle it?</div>
+</div>
+
+<div class="entry jayla">
+<div class="entryhead">
+<div>
+<div class="from">Jayla</div>
+<div class="role">Reply</div>
+</div>
+<div>Final</div>
+</div>
+<div class="body">You said the story wasn't finished.
+
+I agree.
+
+There's still a shipment people think disappeared.
+Still a route they think died in Ely.
+
+If you want your answer, follow the road <span id="west-trigger" style="cursor:pointer;text-decoration:underline dotted;">west</span>.
+
+You already know the ground I'm talking about.</div>
+</div>
+
+<div class="footer">
+The visible thread should suggest a meeting, a route, and unfinished business. The hidden file is hidden in the word west of the last message sent.
+</div>
+
+</div>
+
+    <div style="display:none" id="bradford-note">
+      <pre>bradford.txt
+
+You were right not to bury it.
+
+Unfinished business is on the horizon.
+When it moves, it will not come back quiet.
+
+Watch the westbound ground.
+Watch the things people think went cold.
+Watch for the one who was never finished.
+      </pre>
+    </div>
+
+</div>
+</div>
+<script>
+const trigger = document.getElementById('west-trigger');
+const note = document.getElementById('bradford-note');
+if(trigger){
+  trigger.addEventListener('click', ()=>{
+    note.style.display = 'block';
+    note.scrollIntoView({behavior:'smooth'});
+  });
+}
+</script>
+</body>
+</html>
